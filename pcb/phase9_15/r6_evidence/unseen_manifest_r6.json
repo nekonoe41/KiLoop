@@ -1,0 +1,137 @@
+{
+  "freeze_tag": "r6-freeze",
+  "boards": [
+    {
+      "board_id": "r6_u1_fader_buddy",
+      "repo": "scottbez1/FaderBuddy",
+      "commit_sha": "531ae6a6f40e0a973bb286b10c7ca30df49dd674",
+      "license": "Apache-2.0",
+      "layers_expected": 2,
+      "pcb_raw_url": "https://raw.githubusercontent.com/scottbez1/FaderBuddy/531ae6a6f40e0a973bb286b10c7ca30df49dd674/electronics/fader_buddy_main.kicad_pcb",
+      "pro_raw_url": "https://raw.githubusercontent.com/scottbez1/FaderBuddy/531ae6a6f40e0a973bb286b10c7ca30df49dd674/electronics/fader_buddy_main.kicad_pro",
+      "orig_pcb_sha256": "3799eeb1415c76eb61e2ba10a14fac6110e2ea1c613f28d630a41daa27d2a010",
+      "unrouted_pcb_sha256": "3964daf90a7cc4a0efb369ab417d6a23edf4bf37d4639df7246555ea9fa5ce49",
+      "pro_sha256": "8cc4656b678754559fd190d40edeffde2d42d51e2b611c6a4b73f7ab7d46753c",
+      "parsed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "parsed_pads": 110,
+      "parsed_size_mm": [
+        59.0,
+        17.0
+      ]
+    },
+    {
+      "board_id": "r6_u2_wio_sx1262",
+      "repo": "Seeed-Studio/OPL_Kicad_Library",
+      "commit_sha": "b0035c51eb0348bb3e165fdb2f2765fa3d1d17bd",
+      "license": "CC-BY-SA 4.0",
+      "layers_expected": 2,
+      "pcb_raw_url": "https://raw.githubusercontent.com/Seeed-Studio/OPL_Kicad_Library/b0035c51eb0348bb3e165fdb2f2765fa3d1d17bd/Seeed%20Studio%20Wio%20SX1262%20for%20XIAO%20ESP32S3/Wio-SX1262%20for%20ESP32S3.kicad_pcb",
+      "pro_raw_url": "https://raw.githubusercontent.com/Seeed-Studio/OPL_Kicad_Library/b0035c51eb0348bb3e165fdb2f2765fa3d1d17bd/Seeed%20Studio%20Wio%20SX1262%20for%20XIAO%20ESP32S3/Wio-SX1262%20for%20ESP32S3.kicad_pro",
+      "orig_pcb_sha256": "a9233f754d848d4344d43613805054fd9860118711b067047ae42bafeacc49da",
+      "unrouted_pcb_sha256": "01a2efea2fe223c7819ab59dee0383f34314dc10c2ea0776c4e13821a4123beb",
+      "pro_sha256": "c9cd07bfdba9ee5779eb384844ee3a5e28c66f07e52a53fd7675a1c02a8fc08f",
+      "parsed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "parsed_pads": 77,
+      "parsed_size_mm": [
+        17.78,
+        21.44
+      ]
+    },
+    {
+      "board_id": "r6_u3_sf_stc31",
+      "repo": "sparkfun/SparkFun_CO2_Sensor-STC31",
+      "commit_sha": "8bda1b1db261c9b8a353dc2212e80b93e4b3bbed",
+      "license": "CC-BY-SA 4.0",
+      "layers_expected": 2,
+      "pcb_raw_url": "https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor-STC31/8bda1b1db261c9b8a353dc2212e80b93e4b3bbed/Hardware/SparkFun_STC31.kicad_pcb",
+      "pro_raw_url": "https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor-STC31/8bda1b1db261c9b8a353dc2212e80b93e4b3bbed/Hardware/SparkFun_STC31.kicad_pro",
+      "orig_pcb_sha256": "2f0b776e30ed927d1ca51691ac96673f06e43d589a35ed92295a0cc19c1c167c",
+      "unrouted_pcb_sha256": "1e1d1395955e4ad50873c4c390d1ed8d607aac79f8fe31c9edd4d355f3627866",
+      "pro_sha256": "6570e9e77491180887bf774d341826c2e99abfba0f124bc7da8caee6baf3ce34",
+      "parsed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "parsed_pads": 71,
+      "parsed_size_mm": [
+        25.4,
+        25.4
+      ]
+    },
+    {
+      "board_id": "r6_u4_can_bus_analyzer",
+      "repo": "i2cjak/Framework_Expansion_Cards",
+      "commit_sha": "4bd519ce81551bd3ff16f3c646c3e2b50b69e914",
+      "license": "CERN-OHL-P v2",
+      "layers_expected": 4,
+      "pcb_raw_url": "https://raw.githubusercontent.com/i2cjak/Framework_Expansion_Cards/4bd519ce81551bd3ff16f3c646c3e2b50b69e914/Day_08_CAN_Bus_Analyzer/Day_08_CAN_Bus_Analyzer.kicad_pcb",
+      "pro_raw_url": "https://raw.githubusercontent.com/i2cjak/Framework_Expansion_Cards/4bd519ce81551bd3ff16f3c646c3e2b50b69e914/Day_08_CAN_Bus_Analyzer/Day_08_CAN_Bus_Analyzer.kicad_pro",
+      "orig_pcb_sha256": "e9983bcb0a76dd7beffb4d7e4cbc1175174898d5d33070bcc0e48786fedd6109",
+      "unrouted_pcb_sha256": "fe05d6d53080a53cc44874bb0644e0370e568fae5747ec1fec8550e65fc6ea14",
+      "pro_sha256": "a223de9f7839da8b05049cfd3eb5036dde74c194e345b315255feb1c87d34cea",
+      "parsed_layers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "parsed_pads": 196,
+      "parsed_size_mm": [
+        26.0,
+        30.0
+      ]
+    },
+    {
+      "board_id": "r6_u5_mcu_datalogger",
+      "repo": "stephen-j8/MCU-Datalogger-KICAD",
+      "commit_sha": "2e61cf658d3b871f3c9f8056deed25089944a58e",
+      "license": "MIT",
+      "layers_expected": 4,
+      "pcb_raw_url": "https://raw.githubusercontent.com/stephen-j8/MCU-Datalogger-KICAD/2e61cf658d3b871f3c9f8056deed25089944a58e/MCU%20Datalogger.kicad_pcb",
+      "pro_raw_url": "https://raw.githubusercontent.com/stephen-j8/MCU-Datalogger-KICAD/2e61cf658d3b871f3c9f8056deed25089944a58e/MCU%20Datalogger.kicad_pro",
+      "orig_pcb_sha256": "633b1b2768b817612e1cb3b2c9bf9877fb257031232b1055a389bb261f8d3661",
+      "unrouted_pcb_sha256": "b5ddaf0128b2832b98bbe09f8b1110e04c5951b87bea070e7fa927a14340f217",
+      "pro_sha256": "a26e138f480928fed0b81b16bb23b27af69bf905f80cb8308d25ad19db8d885e",
+      "parsed_layers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "parsed_pads": 117,
+      "parsed_size_mm": [
+        45.16,
+        30.79
+      ]
+    },
+    {
+      "board_id": "r6_u6_stepper_controller",
+      "repo": "abdallah-yasser/stepper-motor-controller-pcb",
+      "commit_sha": "423611511d91e90b963dcaad778a4dc3519818c5",
+      "license": "MIT",
+      "layers_expected": 4,
+      "pcb_raw_url": "https://raw.githubusercontent.com/abdallah-yasser/stepper-motor-controller-pcb/423611511d91e90b963dcaad778a4dc3519818c5/hardware/stepper_controller.kicad_pcb",
+      "pro_raw_url": "https://raw.githubusercontent.com/abdallah-yasser/stepper-motor-controller-pcb/423611511d91e90b963dcaad778a4dc3519818c5/hardware/stepper_controller.kicad_pro",
+      "orig_pcb_sha256": "b1b9bfd238159b85bcf02a00d1fd9a82ed50ebf87c65a4a67de0e7d961532e9a",
+      "unrouted_pcb_sha256": "edc9b40789a6a220da9c4d963cbbe132400fceee61a010a4dd0d27856a6dc92c",
+      "pro_sha256": "fbcedb4a077a7229685b019226baec0490d84e1f92c079e76b70d0bba6a0f655",
+      "parsed_layers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "parsed_pads": 250,
+      "parsed_size_mm": [
+        60.0,
+        47.0
+      ]
+    }
+  ]
+}

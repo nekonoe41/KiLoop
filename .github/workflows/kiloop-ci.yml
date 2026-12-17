@@ -1,0 +1,53 @@
+name: KiLoop Fail-Closed Verification CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tier1-fail-closed-electrical-gates:
+    name: Tier-1 Fail-Closed P0 & P13 Electrical Gates (20 tests, ngspice)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout KiLoop
+        uses: actions/checkout@v4
+        with:
+          path: KiLoop
+          persist-credentials: false
+
+      - name: Checkout pinned upstream kicad-happy-ref
+        uses: actions/checkout@v4
+        with:
+          repository: aklofas/kicad-happy
+          ref: 6b9767e19979cdef91631573753b1547efdbeab9
+          path: kicad-happy-ref
+          persist-credentials: false
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system ngspice and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ngspice
+          ngspice --version
+          python3 -m pip install --upgrade pip
+          python3 -m pip install numpy scipy shapely
+
+      - name: Verify bootstrap preflight (Tier-1 standalone)
+        working-directory: KiLoop
+        run: bash scripts/bootstrap_r6_repro.sh --tier1 --check
+
+      - name: Run Tier-1 Fail-Closed P0 + P13 Verification Suite (20 tests)
+        working-directory: KiLoop
+        run: bash scripts/bootstrap_r6_repro.sh --tier1

@@ -1,0 +1,97 @@
+{
+  "schema_version": "r6-verdicts-1.1",
+  "project": "KiLoop",
+  "round": 6,
+  "source_provenance": "Historical Lab-stage PCB engine audit; private revisions are not included in the public release.",
+  "branch": "archived R6 research branch",
+  "r5_authoritative_commit": "not published",
+  "r6_initial_freeze_tag": "r6-freeze",
+  "r6_initial_freeze_commit": "not published",
+  "r6_freeze_tag": "r6-freeze-v3",
+  "r6_freeze_tag_object": "not published",
+  "r6_freeze_commit": "not published",
+  "verification_environment": {
+    "colab_tier": "0-CU CPU (all runtimes deleted after run)",
+    "kicad_cli": "10.0.9",
+    "ngspice": "** ngspice-42 : Circuit level simulation program",
+    "verification_tier": "MODEL_LUMPED_PROXY"
+  },
+  "overall_verdict": "PARTIAL",
+  "p0_p1_all_pass": true,
+  "main_promotion_approved": false,
+  "gates": {
+    "G0_git_restoration": {
+      "verdict": "PASS",
+      "r5_bundle_sha256": "32981ead55d185a3e3cd1a502cec1bf1ac9066f3f4b1bd02305738233fccc784",
+      "historical_tags_verified": 6,
+      "main_modified": false
+    },
+    "G1_strict_model_no_false_pass": {
+      "verdict": "PASS",
+      "unit_tests_passed": "3/3"
+    },
+    "G2_pdn_authority_and_validation": {
+      "verdict": "PASS",
+      "unit_tests_passed": "3/3"
+    },
+    "G3_rp_and_loop_l_authority": {
+      "verdict": "PASS",
+      "unit_tests_passed": "3/3"
+    },
+    "G6_mid_p0_audit": {
+      "verdict": "PASS",
+      "audited_commit": "audited fix snapshot"
+    },
+    "G4_dspic33ak_carrier": {
+      "verdict": "PASS",
+      "verification_tier": "MODEL_LUMPED_PROXY",
+      "erc_errors": 0,
+      "pipeline_rc": 0,
+      "wall_s": 79.48,
+      "routing_legality": "PASS",
+      "constraint_authority": "PASS",
+      "pdn_status": "PASS",
+      "spice_status": "PASS",
+      "spice_verification_status": "VERIFIED_PASS",
+      "loop_l_status": "WARN",
+      "rp_status": "WARN",
+      "electrical_model": "PASS",
+      "integration_status": "INTEGRATED_PASS",
+      "relocated_verify_status": "INTEGRATED_PASS",
+      "arm_a_baseline_status": "GATE_FAIL",
+      "neg_no_pdn_config_status": "BLOCKED",
+      "xc_dsc_v400_build": "PASS",
+      "caveat": "MODEL_LUMPED_PROXY only (rp_model=WARN, loop_l_model=WARN); not physical SI/PI/EMI or fabrication sign-off."
+    },
+    "G5_router_improvement": {
+      "verdict": "PARTIAL",
+      "focus3": {
+        "r4_u2_stcc4": {"r5_new": 16, "r5_unconn": 0, "r6_new": 0, "r6_unconn": 0, "r6_wall_s": 14.67, "r6_closed_pass": true},
+        "r4_u5_im19": {"r5_new": 0, "r5_unconn": 19, "r6_new": 0, "r6_unconn": 3, "r6_wall_s": 54.71, "r6_closed_pass": false},
+        "r4_u6_antmicro_m2": {"r5_new": 0, "r5_unconn": 93, "r6_new": 0, "r6_unconn": 21, "r6_wall_s": 54.45, "r6_closed_pass": false}
+      },
+      "sparkfun5_closed_pass": "15/15",
+      "sparkfun5_zero_err_zero_unconn": "15/15"
+    },
+    "G6_final_unseen_benchmark": {
+      "verdict": "PARTIAL",
+      "boards_count": 6,
+      "seeds": [7, 42, 73],
+      "regressions_vs_r5": 0,
+      "r5_adaptive": {"runs": 18, "closed_pass": 3, "total_new_errors": 3, "total_unconnected": 600, "mean_wall_s": 56.40},
+      "r6_improved": {"runs": 18, "closed_pass": 3, "total_new_errors": 0, "total_unconnected": 176, "mean_wall_s": 58.01}
+    },
+    "G7_reproducibility_and_packaging": {
+      "verdict": "PASS",
+      "empty_dir_repro_tests": "16/16 OK (79.80s)",
+      "p13_and_cli_tests": "31/31 OK (22.91s)",
+      "colab_tarballs_verified": 4,
+      "colab_runtimes_deleted": true
+    }
+  },
+  "disclosed_gaps": [
+    "G4 INTEGRATED_PASS is bounded to MODEL_LUMPED_PROXY (rp_model=WARN, loop_l_model=WARN) and is not physical SI/PI/EMI compliance or fabrication sign-off.",
+    "Hard 4L Focus 3 boards (r4_u5_im19: 3 unconn, r4_u6_antmicro_m2: 21 unconn) and 5/6 G6-Unseen boards (176 total unconn, 3/18 closed_pass) remain unclosed within the 60s budget despite 0 new DRC errors and -70.7% unconnected reduction.",
+    "r5_configs/SHA256SUMS.txt lists two external R5 transfer artifacts outside the committed repository tree."
+  ]
+}

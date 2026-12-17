@@ -1,0 +1,18 @@
+{
+  "device": "dsPIC33AK512MPS506",
+  "source": "Microchip DS70005591D carrier board power rail thermal specification",
+  "rail_thermal_specs": {
+    "+3V3": {
+      "current_a": 0.30,
+      "copper_oz": 1.0,
+      "delta_t_c": 10.0,
+      "layer": "external"
+    },
+    "VDDCORE": {
+      "current_a": 0.25,
+      "copper_oz": 1.0,
+      "delta_t_c": 10.0,
+      "layer": "external"
+    }
+  }
+}

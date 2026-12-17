@@ -1,0 +1,12 @@
+# Local execution only; small reviewed evidence/fixtures may be committed explicitly.
+.work/
+runs/
+artifacts/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.env
+.env.*
+!.env.example

@@ -1,0 +1,145 @@
+{
+  "kicad_cli_version": "10.0.9",
+  "ngspice_version": "** ngspice-42 : Circuit level simulation program",
+  "stackup": "4L SIG-GND-GND-SIG (JLC04161H-7628 1.6mm: F.Cu 0.035 / PP 0.20 / In1.Cu GND / Core 1.065 / In2.Cu GND / PP 0.20 / B.Cu 0.035)",
+  "erc_rc": 0,
+  "erc_errors": 0,
+  "pipeline_rc": 0,
+  "wall_s": 36.36,
+  "status_domains": {
+    "routing_legality": "PASS",
+    "constraint_authority": "PASS",
+    "electrical_model": "PASS",
+    "integration_status": "INTEGRATED_PASS"
+  },
+  "reasons": [],
+  "p9_status": "WARN",
+  "p13_status": "PASS",
+  "p13_model_statuses": {
+    "rp_model": {
+      "execution_status": "EXECUTED",
+      "verification_status": "VERIFIED",
+      "applicability": "REQUIRED",
+      "status": "PASS"
+    },
+    "loop_l_model": {
+      "execution_status": "EXECUTED",
+      "verification_status": "VERIFIED",
+      "applicability": "REQUIRED",
+      "status": "PASS"
+    },
+    "si_skew_model": {
+      "execution_status": "EXECUTED",
+      "verification_status": "VERIFIED",
+      "applicability": "NOT_APPLICABLE",
+      "status": "PASS"
+    },
+    "pdn_model": {
+      "execution_status": "EXECUTED",
+      "verification_status": "VERIFIED",
+      "applicability": "REQUIRED",
+      "status": "PASS"
+    },
+    "spice_model": {
+      "execution_status": "EXECUTED",
+      "verification_status": "VERIFIED_PASS",
+      "applicability": "REQUIRED",
+      "status": "PASS"
+    }
+  },
+  "p13_finding_counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "p13_rule_ids": [],
+  "switcher_hot_loops": [
+    {
+      "loop_class": "switcher_hot_loop",
+      "regulator_ref": "U1",
+      "input_cap_ref": "C_SWVDD_HF",
+      "inductor_ref": "L_CORE",
+      "pin_authority": "device_model",
+      "sw_pin": "54",
+      "vin_pin": "53",
+      "gnd_pin": "55",
+      "nets": [
+        "+3V3",
+        "GND",
+        "VDDCORE_LX"
+      ],
+      "routed_path_complete": true,
+      "missing_legs": [],
+      "routed_length_mm": 8.707,
+      "plane_return_span_mm": 2.804,
+      "via_count": 4,
+      "l_wheeler_trace_nh": 2.4744,
+      "l_goldfarb_via_nh": 2.658,
+      "l_plane_detour_nh": 0.7409,
+      "l_loop_nh": 5.8733
+    }
+  ],
+  "pdn_rails_summary": {
+    "+3V3": {
+      "status": "PASS",
+      "v_rail": 3.3,
+      "i_trans_a": 0.15,
+      "ripple_pct": 5.0,
+      "z_target_ohm": 1.1,
+      "band_max_z_ic_ohm": 0.156863,
+      "freq_at_band_max_hz": 100000.0
+    },
+    "VDDCORE": {
+      "status": "PASS",
+      "v_rail": 1.1,
+      "i_trans_a": 0.1,
+      "ripple_pct": 5.0,
+      "z_target_ohm": 0.55,
+      "band_max_z_ic_ohm": 0.247051,
+      "freq_at_band_max_hz": 100000000.0
+    }
+  },
+  "relocated_verify": {
+    "rc": 0,
+    "status_domains": {
+      "routing_legality": "PASS",
+      "constraint_authority": "PASS",
+      "electrical_model": "PASS",
+      "integration_status": "INTEGRATED_PASS"
+    },
+    "reasons": []
+  },
+  "neg_no_pdn_config": {
+    "rc": 2,
+    "status_domains": {
+      "routing_legality": "PASS",
+      "constraint_authority": "PASS",
+      "electrical_model": "UNKNOWN",
+      "integration_status": "BLOCKED"
+    },
+    "reasons": [
+      "strict_model_p13_submodel_unverified: pdn_status=UNKNOWN",
+      "strict_model_p13_unknown: status=UNKNOWN"
+    ]
+  },
+  "fab_export": {
+    "gerber_rc": 0,
+    "drill_rc": 0,
+    "file_count": 13,
+    "files": [
+      "routed_dspic33ak_carrier_4l_s42_refilled-B_Cu.gbl",
+      "routed_dspic33ak_carrier_4l_s42_refilled-B_Mask.gbs",
+      "routed_dspic33ak_carrier_4l_s42_refilled-B_Paste.gbp",
+      "routed_dspic33ak_carrier_4l_s42_refilled-B_Silkscreen.gbo",
+      "routed_dspic33ak_carrier_4l_s42_refilled-Edge_Cuts.gm1",
+      "routed_dspic33ak_carrier_4l_s42_refilled-F_Cu.gtl",
+      "routed_dspic33ak_carrier_4l_s42_refilled-F_Mask.gts",
+      "routed_dspic33ak_carrier_4l_s42_refilled-F_Paste.gtp",
+      "routed_dspic33ak_carrier_4l_s42_refilled-F_Silkscreen.gto",
+      "routed_dspic33ak_carrier_4l_s42_refilled-In1_Cu.g1",
+      "routed_dspic33ak_carrier_4l_s42_refilled-In2_Cu.g2",
+      "routed_dspic33ak_carrier_4l_s42_refilled-job.gbrjob",
+      "routed_dspic33ak_carrier_4l_s42_refilled.drl"
+    ]
+  }
+}

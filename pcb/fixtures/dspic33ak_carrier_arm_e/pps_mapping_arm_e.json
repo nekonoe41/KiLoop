@@ -1,0 +1,413 @@
+{
+  "schema_version": 2,
+  "model_revision": "dspic33ak512mps506_dfp_1_6_273_r2",
+  "arm_id": "arm_e",
+  "device": {
+    "part_number": "dsPIC33AK512MPS506",
+    "package": "QFN64",
+    "pin_count": 64,
+    "model_revision": "dspic33ak512mps506_dfp_1_6_273_r2",
+    "prior_synthetic_fixture_revision": "synthetic_geometry_fixture_r1",
+    "datasheet_reference": {
+      "document": "DS70005591D",
+      "family": "dsPIC33AK512MPS512 Family Data Sheet",
+      "table": "Table 5 (64-pin dsPIC33AKXXXMPS506/206) & Packaging Information pp. 2057-2059",
+      "package_code": "M7 (64-Lead VQFN 9x9x1.0 mm, 5.4 mm Exposed Pad, Stepped Wettable Flanks)",
+      "package_outline_drawing": "Microchip C04-483-M7 Rev F",
+      "land_pattern_drawing": "Microchip C04-2483-M7 Rev F",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU16/ProductDocuments/DataSheets/dsPIC33AK512MPS512-Family-Data-Sheet-DS70005591.pdf"
+    },
+    "dfp_version": "1.6.273",
+    "dfp_release_date": "2026-09-04",
+    "dfp_sha256": {
+      "Microchip.dsPIC33AK-MP_DFP.pdsc": "9c824559b06ac4002b7a308974d4e03932d6635f0dc19b1dacc5fc0691a69c8c",
+      "atdf/dsPIC33AK512MPS506.atdf": "b10b600641108f65ed16e547dc9e9c71fb9557c8bceab2fd7ecd069c15621e57",
+      "edc/DSPIC33AK512MPS506.PIC": "3ce0e87bf1bdd9a01547cd487abc152b51c8aeb3f159daa28d870ecc577e0431",
+      "xc16/support/dsPIC33A/h/p33AK512MPS506.h": "1d62fa432064f76667a3dadbbecf00241f4eb21fce45a21ab0088ace49ba222b"
+    }
+  },
+  "locked_non_pps_pins": {
+    "1": {
+      "pin_name": "RA0_PGD2",
+      "net": "PGD2",
+      "category": "RESERVED_DBG",
+      "dfp_pad_name": "RA0",
+      "dfp_primary_name": "RA0",
+      "dfp_pin_class": "GPIO_PPS"
+    },
+    "3": {
+      "pin_name": "RA1_PGC2",
+      "net": "PGC2",
+      "category": "RESERVED_DBG",
+      "dfp_pad_name": "RA1",
+      "dfp_primary_name": "RA1",
+      "dfp_pin_class": "GPIO_PPS"
+    },
+    "4": {
+      "pin_name": "VSS_6",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "VSS6A",
+      "dfp_primary_name": "VSS",
+      "dfp_pin_class": "GROUND"
+    },
+    "5": {
+      "pin_name": "VDD_6",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "VDD6A",
+      "dfp_primary_name": "VDD",
+      "dfp_pin_class": "POWER"
+    },
+    "10": {
+      "pin_name": "AVSS",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "AVSS1A",
+      "dfp_primary_name": "AVSS",
+      "dfp_pin_class": "AVSS"
+    },
+    "11": {
+      "pin_name": "AVDD",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "AVDD1A",
+      "dfp_primary_name": "AVDD",
+      "dfp_pin_class": "AVDD"
+    },
+    "12": {
+      "pin_name": "RA2_AD1AN0",
+      "net": "AN0_ISENSE",
+      "category": "ANALOG_ONLY",
+      "dfp_pad_name": "RA2",
+      "dfp_primary_name": "RA2",
+      "dfp_pin_class": "GPIO_PPS"
+    },
+    "14": {
+      "pin_name": "RA4_AD1AN1",
+      "net": "AN1_VSENSE",
+      "category": "ANALOG_ONLY",
+      "dfp_pad_name": "RA4",
+      "dfp_primary_name": "RA4",
+      "dfp_pin_class": "GPIO_PPS"
+    },
+    "18": {
+      "pin_name": "VSS_2",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "VSS2A",
+      "dfp_primary_name": "VSS",
+      "dfp_pin_class": "GROUND"
+    },
+    "19": {
+      "pin_name": "VDD_2",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "VDD2A",
+      "dfp_primary_name": "VDD",
+      "dfp_pin_class": "POWER"
+    },
+    "25": {
+      "pin_name": "VSS_5",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "VSS5A",
+      "dfp_primary_name": "VSS",
+      "dfp_pin_class": "GROUND"
+    },
+    "26": {
+      "pin_name": "VDD_5",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "VDD5A",
+      "dfp_primary_name": "VDD",
+      "dfp_pin_class": "POWER"
+    },
+    "37": {
+      "pin_name": "VSS_1",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "VSS1A",
+      "dfp_primary_name": "VSS",
+      "dfp_pin_class": "GROUND"
+    },
+    "38": {
+      "pin_name": "VDD_1",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "VDD1A",
+      "dfp_primary_name": "VDD",
+      "dfp_pin_class": "POWER"
+    },
+    "39": {
+      "pin_name": "RC0_OSCO",
+      "net": "OSCO",
+      "category": "OSC",
+      "dfp_pad_name": "RC0",
+      "dfp_primary_name": "RC0",
+      "dfp_pin_class": "GPIO_PPS"
+    },
+    "40": {
+      "pin_name": "RC1_OSCI",
+      "net": "OSCI",
+      "category": "OSC",
+      "dfp_pad_name": "RC1",
+      "dfp_primary_name": "RC1",
+      "dfp_pin_class": "GPIO_PPS"
+    },
+    "47": {
+      "pin_name": "VSS_4",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "VSS4A",
+      "dfp_primary_name": "VSS",
+      "dfp_pin_class": "GROUND"
+    },
+    "48": {
+      "pin_name": "VDD_4",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "VDD4A",
+      "dfp_primary_name": "VDD",
+      "dfp_pin_class": "POWER"
+    },
+    "53": {
+      "pin_name": "SWVDD",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "SWVDDA",
+      "dfp_primary_name": "SWVDD",
+      "dfp_pin_class": "SWVDD"
+    },
+    "54": {
+      "pin_name": "Lx",
+      "net": "VDDCORE_LX",
+      "category": "SMPS_LX",
+      "dfp_pad_name": "LXA",
+      "dfp_primary_name": "Lx",
+      "dfp_pin_class": "SMPS_LX"
+    },
+    "55": {
+      "pin_name": "SWVSS",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "SWVSSA",
+      "dfp_primary_name": "SWVSS",
+      "dfp_pin_class": "SWVSS"
+    },
+    "56": {
+      "pin_name": "VDDCORE",
+      "net": "VDDCORE",
+      "category": "VDDCORE",
+      "dfp_pad_name": "VDDCOREA",
+      "dfp_primary_name": "VDDCORE",
+      "dfp_pin_class": "VDDCORE"
+    },
+    "57": {
+      "pin_name": "VSS_3",
+      "net": "GND",
+      "category": "POWER",
+      "dfp_pad_name": "VSS3A",
+      "dfp_primary_name": "VSS",
+      "dfp_pin_class": "GROUND"
+    },
+    "58": {
+      "pin_name": "VDD_3",
+      "net": "+3V3",
+      "category": "POWER",
+      "dfp_pad_name": "VDD3A",
+      "dfp_primary_name": "VDD",
+      "dfp_pin_class": "POWER"
+    },
+    "64": {
+      "pin_name": "MCLR",
+      "net": "MCLR_N",
+      "category": "RESERVED_DBG",
+      "dfp_pad_name": "NMCLR",
+      "dfp_primary_name": "MCLR",
+      "dfp_pin_class": "MCLR"
+    }
+  },
+  "pps_assignments": [
+    {
+      "sig_id": "QEI1_A",
+      "direction": "IN",
+      "connector": "J1_MOTOR",
+      "pkg_pin": 6,
+      "pin_name": "RA11_RP12",
+      "port": "RA11",
+      "rp_num": 12,
+      "needs_5v_tol": false,
+      "five_v_tolerant": false,
+      "five_v_tolerance_condition": "not_5v_tolerant_analog_capable_ANSELA11_max_vdd_plus_0p3v",
+      "rpinr_reg": "RPINR9",
+      "rpinr_field": "QEIA1R",
+      "rpinr_shift": 0
+    },
+    {
+      "sig_id": "QEI1_B",
+      "direction": "IN",
+      "connector": "J1_MOTOR",
+      "pkg_pin": 7,
+      "pin_name": "RA8_RP9",
+      "port": "RA8",
+      "rp_num": 9,
+      "needs_5v_tol": false,
+      "five_v_tolerant": false,
+      "five_v_tolerance_condition": "not_5v_tolerant_analog_capable_ANSELA8_max_vdd_plus_0p3v",
+      "rpinr_reg": "RPINR9",
+      "rpinr_field": "QEIB1R",
+      "rpinr_shift": 8
+    },
+    {
+      "sig_id": "PWM_SYNCO",
+      "direction": "OUT",
+      "connector": "J1_MOTOR",
+      "pkg_pin": 15,
+      "pin_name": "RA5_RP6",
+      "port": "RA5",
+      "rp_num": 6,
+      "needs_5v_tol": false,
+      "five_v_tolerant": false,
+      "five_v_tolerance_condition": "not_5v_tolerant_analog_capable_ANSELA5_max_vdd_plus_0p3v",
+      "rpor_reg": "RPOR1",
+      "rpor_bitfield": "RP6R",
+      "rpor_shift": 8,
+      "rpout_func": "PEVTA",
+      "rpout_macro": "_RPOUT_PEVTA",
+      "pps_func_code": 61
+    },
+    {
+      "sig_id": "PWM_FLT1",
+      "direction": "IN",
+      "connector": "J1_MOTOR",
+      "pkg_pin": 16,
+      "pin_name": "RA6_RP7",
+      "port": "RA6",
+      "rp_num": 7,
+      "needs_5v_tol": false,
+      "five_v_tolerant": false,
+      "five_v_tolerance_condition": "not_5v_tolerant_analog_capable_ANSELA6_max_vdd_plus_0p3v",
+      "rpinr_reg": "RPINR8",
+      "rpinr_field": "PCI8R",
+      "rpinr_shift": 0
+    },
+    {
+      "sig_id": "UART1_RX",
+      "direction": "IN",
+      "connector": "J2_COMMS",
+      "pkg_pin": 31,
+      "pin_name": "RB10_RP27",
+      "port": "RB10",
+      "rp_num": 27,
+      "needs_5v_tol": false,
+      "five_v_tolerant": false,
+      "five_v_tolerance_condition": "not_5v_tolerant_analog_capable_ANSELB10_max_vdd_plus_0p3v",
+      "rpinr_reg": "RPINR13",
+      "rpinr_field": "U1RXR",
+      "rpinr_shift": 0
+    },
+    {
+      "sig_id": "UART1_TX",
+      "direction": "OUT",
+      "connector": "J2_COMMS",
+      "pkg_pin": 32,
+      "pin_name": "RB11_RP28",
+      "port": "RB11",
+      "rp_num": 28,
+      "needs_5v_tol": false,
+      "five_v_tolerant": false,
+      "five_v_tolerance_condition": "not_5v_tolerant_analog_capable_ANSELB11_max_vdd_plus_0p3v",
+      "rpor_reg": "RPOR6",
+      "rpor_bitfield": "RP28R",
+      "rpor_shift": 24,
+      "rpout_func": "U1TX",
+      "rpout_macro": "_RPOUT_U1TX",
+      "pps_func_code": 19
+    },
+    {
+      "sig_id": "SPI1_SDI",
+      "direction": "IN",
+      "connector": "J2_COMMS",
+      "pkg_pin": 33,
+      "pin_name": "RC8_RP41",
+      "port": "RC8",
+      "rp_num": 41,
+      "needs_5v_tol": true,
+      "five_v_tolerant": true,
+      "five_v_tolerance_condition": "digital_only_no_ansel_5v_tolerant_when_vdd_ge_3p0v_max_5p5v_ds70005591c",
+      "rpinr_reg": "RPINR14",
+      "rpinr_field": "SDI1R",
+      "rpinr_shift": 16
+    },
+    {
+      "sig_id": "SPI1_SDO",
+      "direction": "OUT",
+      "connector": "J2_COMMS",
+      "pkg_pin": 34,
+      "pin_name": "RC9_RP42",
+      "port": "RC9",
+      "rp_num": 42,
+      "needs_5v_tol": true,
+      "five_v_tolerant": true,
+      "five_v_tolerance_condition": "digital_only_no_ansel_5v_tolerant_when_vdd_ge_3p0v_max_5p5v_ds70005591c",
+      "rpor_reg": "RPOR10",
+      "rpor_bitfield": "RP42R",
+      "rpor_shift": 8,
+      "rpout_func": "SDO1",
+      "rpout_macro": "_RPOUT_SDO1",
+      "pps_func_code": 25
+    },
+    {
+      "sig_id": "SPI1_SCK",
+      "direction": "OUT",
+      "connector": "J2_COMMS",
+      "pkg_pin": 35,
+      "pin_name": "RC6_RP39",
+      "port": "RC6",
+      "rp_num": 39,
+      "needs_5v_tol": true,
+      "five_v_tolerant": true,
+      "five_v_tolerance_condition": "digital_only_no_ansel_5v_tolerant_when_vdd_ge_3p0v_max_5p5v_ds70005591c",
+      "rpor_reg": "RPOR9",
+      "rpor_bitfield": "RP39R",
+      "rpor_shift": 16,
+      "rpout_func": "SCK1",
+      "rpout_macro": "_RPOUT_SCK1",
+      "pps_func_code": 26
+    },
+    {
+      "sig_id": "CAN1_TX",
+      "direction": "OUT",
+      "connector": "J3_AUX",
+      "pkg_pin": 50,
+      "pin_name": "RD1_RP50",
+      "port": "RD1",
+      "rp_num": 50,
+      "needs_5v_tol": true,
+      "five_v_tolerant": true,
+      "five_v_tolerance_condition": "digital_only_no_ansel_5v_tolerant_when_vdd_ge_3p0v_max_5p5v_ds70005591c",
+      "rpor_reg": "RPOR12",
+      "rpor_bitfield": "RP50R",
+      "rpor_shift": 8,
+      "rpout_func": "CAN1TX",
+      "rpout_macro": "_RPOUT_CAN1TX",
+      "pps_func_code": 17
+    },
+    {
+      "sig_id": "CAN1_RX",
+      "direction": "IN",
+      "connector": "J3_AUX",
+      "pkg_pin": 49,
+      "pin_name": "RD0_RP49",
+      "port": "RD0",
+      "rp_num": 49,
+      "needs_5v_tol": true,
+      "five_v_tolerant": true,
+      "five_v_tolerance_condition": "digital_only_no_ansel_5v_tolerant_when_vdd_ge_3p0v_max_5p5v_ds70005591c",
+      "rpinr_reg": "RPINR17",
+      "rpinr_field": "CAN1RXR",
+      "rpinr_shift": 16
+    }
+  ]
+}

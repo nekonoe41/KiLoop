@@ -1,0 +1,20 @@
+{
+  "schema_version": "pdn_config.v1",
+  "device": "DSPIC33AK512MPS506",
+  "rail_specs": {
+    "+3V3": {
+      "v_rail": 3.3,
+      "i_trans_a": 0.15,
+      "ripple_pct": 5.0,
+      "f_eval_min_hz": 100000.0,
+      "f_eval_max_hz": 100000000.0
+    },
+    "VDDCORE": {
+      "v_rail": 1.1,
+      "i_trans_a": 0.1,
+      "ripple_pct": 5.0,
+      "f_eval_min_hz": 100000.0,
+      "f_eval_max_hz": 100000000.0
+    }
+  }
+}
